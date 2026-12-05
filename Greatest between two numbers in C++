@@ -1,0 +1,15 @@
+#include<iostream>
+using namespace std;
+int main()
+{
+  int a;
+  int b;
+  cout<<"Enterthe number to check the greatest integer:\n";
+  cin>>a;
+  cin>>b;
+  if(a>b)
+    cout<<"A is larger than B";
+  else
+    cout<<"B is larger than A";
+  return 0;
+}
